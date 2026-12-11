@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://andeyxiaomi-cyber.github.io/car-life-sim-site/sitemap.xml
